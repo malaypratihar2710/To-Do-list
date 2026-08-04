@@ -10,7 +10,7 @@ const list = document.querySelector("#add-list");
 
 
 /* ===========================
-   EVENTS
+  ADD INPUT EVENTS
 =========================== */
 
 button.addEventListener("click", addTask);
@@ -24,6 +24,8 @@ input.addEventListener("keydown", function(event){
     }
 
 });
+
+
 
 
 /* ===========================
@@ -80,4 +82,32 @@ function createTask(taskText){
 
     list.append(taskContainer);
 
+    /* ===========================
+DELETE BUTTON EVENTS
+=========================== */
+
+
+deleteButton.addEventListener("click",()=>{taskContainer.remove();
+   return;
+} );
+
+deleteButton.addEventListener("keydown", function(event){
+
+    if(event.key === "Enter"){
+
+        taskContainer.remove();
+        return;
+
+    }
+
+});
+
+
+
+
+
 }
+
+
+
+
