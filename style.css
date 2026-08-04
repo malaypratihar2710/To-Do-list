@@ -1,0 +1,211 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   VARIABLES
+=========================== */
+
+:root{
+
+    --page-color1:rgb(149,57,234);
+    --page-color2:rgb(119,119,237);
+
+    --container-color:rgb(215,207,223);
+
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        var(--page-color2),
+        var(--page-color1)
+    );
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:400px;
+
+    background:var(--container-color);
+
+    padding:20px;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 8px 16px rgba(0,0,0,.25),
+        0 4px 6px rgba(0,0,0,.15);
+
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+h2{
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   INPUT SECTION
+=========================== */
+
+.input-box{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+}
+
+#input{
+
+    flex:1;
+
+    padding:10px;
+
+    border-radius:5px;
+
+    border:none;
+
+    outline:none;
+
+}
+
+#btn{
+
+    padding:10px 15px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    background:rgb(174,120,223);
+
+    color:white;
+
+    transition:all .2s ease;
+
+}
+
+#btn:hover{
+    transform: scale(0.9);
+
+    background:rgb(128,56,196);
+
+}
+
+/* ===========================
+   TASK LIST
+=========================== */
+
+#add-list{
+
+    max-height:30rem;
+
+    overflow-y:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+/* ===========================
+   SINGLE TASK
+=========================== */
+
+.single-task{
+
+    display:flex;
+
+    /* justify-content:space-between; */
+
+    align-items:baseline;
+
+    gap:10px;
+
+}
+
+.task{
+
+    flex:1;
+
+    list-style-position:inside;
+
+    background:white;
+
+    padding:10px;
+
+    border-radius:6px;
+
+    border:1px solid rgba(0,0,0,.15);
+
+    word-break:break-word;
+
+}
+
+.task-btn{
+
+    padding:8px 12px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    background:#d9534f;
+
+    color:white;
+
+}
+
+.task-btn:hover{
+
+    opacity:.9;
+
+}
