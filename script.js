@@ -57,12 +57,20 @@ function addTask(){
 
 function createTask(taskText){
 
+                /*CREATING ELEMENT */
+
     const taskContainer = document.createElement("div");
 
     const task = document.createElement("li");
 
     const deleteButton = document.createElement("button");
 
+    const checkbtn=document.createElement("button")
+     
+
+
+
+/*GIVING CLASS TO AN ELEMENT */
 
     taskContainer.classList.add("single-task");
 
@@ -71,11 +79,19 @@ function createTask(taskText){
     deleteButton.classList.add("task-btn");
 
 
+    checkbtn.classList.add("uncheckbtn")
+
+/** text content */
+
     task.textContent = taskText;
 
     deleteButton.textContent = "Delete";
+    checkbtn.textContent="Pending"
 
 
+    /*POSITIONING OF AN ELEMENT */
+
+taskContainer.append(checkbtn);
     taskContainer.append(task);
 
     taskContainer.append(deleteButton);
@@ -102,6 +118,24 @@ deleteButton.addEventListener("keydown", function(event){
 
 });
 
+/* CHECKBOX BOTTON*/
+
+
+
+checkbtn.addEventListener("click",()=>{
+    checkbtn.classList.toggle("uncheckbtn");
+   checkbtn.classList.toggle("checkbtn");
+   task.classList.toggle("notask");
+
+if(checkbtn.classList.contains("checkbtn")){
+    checkbtn.textContent="Done"
+}
+else{
+    checkbtn.textContent="Pending"
+}
+
+
+})
 
 
 

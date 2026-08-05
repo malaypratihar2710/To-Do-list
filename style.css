@@ -209,3 +209,54 @@ h2{
     opacity:.9;
 
 }
+
+/* 
+CHECKBOX BUTTON DESIGN */
+
+.uncheckbtn{
+    padding:8px 12px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    background:#d9534f;
+
+    color:white;
+}
+
+.checkbtn{
+    padding:8px 9px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    background:#189c44;
+
+    color:white;
+
+
+}
+
+.notask{
+     flex:1;
+
+    list-style-position:inside;
+
+    background:white;
+
+    padding:10px;
+
+    border-radius:6px;
+
+    border:1px solid rgba(0,0,0,.15);
+
+    word-break:break-word;
+
+    text-decoration: line-through;
+}
