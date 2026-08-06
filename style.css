@@ -260,3 +260,38 @@ CHECKBOX BUTTON DESIGN */
 
     text-decoration: line-through;
 }
+
+
+/* ===========================
+   EDIT BUTTON
+=========================== */
+
+.edit{
+    padding:8px 10px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    background:#d9534f;
+
+    color:white;
+}
+
+.newedit{
+
+padding:8px 10px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    background:rgb(174,120,223);
+
+    color:white;
+
+}
